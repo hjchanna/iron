@@ -1,0 +1,13 @@
+[package]
+name = "iron-search"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Full-text search index for Iron"
+
+[dependencies]
+anyhow.workspace = true
+thiserror.workspace = true
+tantivy.workspace = true
+tracing.workspace = true
+iron-core.workspace = true

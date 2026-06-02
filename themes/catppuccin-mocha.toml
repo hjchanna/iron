@@ -1,0 +1,41 @@
+# Catppuccin Mocha Theme for Iron
+
+[colors]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+primary = "#89b4fa"
+secondary = "#89dceb"
+accent = "#f5c7e7"
+error = "#f38ba8"
+warning = "#f9e2af"
+success = "#a6e9a1"
+border = "#45475a"
+
+[colors.selection]
+background = "#45475a"
+foreground = "#cdd6f4"
+bold = true
+
+[colors.title]
+foreground = "#89b4fa"
+bold = true
+
+[colors.text]
+foreground = "#cdd6f4"
+
+[colors.link]
+foreground = "#89b4fa"
+underline = true
+
+[colors.tag]
+foreground = "#f5c7e7"
+
+[colors.heading]
+foreground = "#89dceb"
+bold = true
+
+[colors.code]
+foreground = "#a6e9a1"
+
+[colors.blockquote]
+foreground = "#a6adc8"

@@ -1,0 +1,41 @@
+# Gruvbox Dark Theme for Iron
+
+[colors]
+background = "#282828"
+foreground = "#ebdbb2"
+primary = "#83a598"
+secondary = "#fabd2f"
+accent = "#d3869b"
+error = "#fb4934"
+warning = "#fabd2f"
+success = "#b8bb26"
+border = "#665c54"
+
+[colors.selection]
+background = "#504945"
+foreground = "#ebdbb2"
+bold = true
+
+[colors.title]
+foreground = "#83a598"
+bold = true
+
+[colors.text]
+foreground = "#ebdbb2"
+
+[colors.link]
+foreground = "#83a598"
+underline = true
+
+[colors.tag]
+foreground = "#d3869b"
+
+[colors.heading]
+foreground = "#fabd2f"
+bold = true
+
+[colors.code]
+foreground = "#b8bb26"
+
+[colors.blockquote]
+foreground = "#bdae93"

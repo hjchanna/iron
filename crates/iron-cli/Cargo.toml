@@ -1,0 +1,24 @@
+[package]
+name = "iron-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI entry point for Iron"
+
+[[bin]]
+name = "iron"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+clap = { version = "4", features = ["derive"] }
+crossterm.workspace = true
+ratatui.workspace = true
+iron-core.workspace = true
+iron-tui.workspace = true
+iron-editor.workspace = true
+iron-search.workspace = true
+iron-graph.workspace = true
+iron-plugin.workspace = true

@@ -1,0 +1,29 @@
+# Iron Configuration
+# See docs/CONFIGURATION.md for all options
+
+[vault]
+path = "."
+daily_folder = "daily"
+template_folder = "templates"
+
+[editor]
+vim_mode = true
+auto_save = true
+auto_save_interval = 5000
+tab_size = 2
+line_numbers = true
+word_wrap = true
+
+[theme]
+name = "catppuccin-mocha"
+
+[search]
+max_results = 50
+context_lines = 2
+
+[graph]
+layout = "force-directed"
+show_tags = true
+
+[plugins]
+enabled = []

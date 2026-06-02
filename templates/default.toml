@@ -1,0 +1,16 @@
+# Default templates for Iron
+
+[daily]
+name = "Daily Note"
+description = "Template for daily notes"
+content = """
+# {{date}}
+
+## Tasks
+- [ ] 
+
+## Notes
+
+
+## Links
+"""

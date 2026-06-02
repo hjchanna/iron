@@ -1,0 +1,35 @@
+# Iron Project Configuration
+
+# Target directory
+/target/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.dll
+
+# Logs
+*.log
+
+# Cargo
+**/target/
+**/*.rs.bk
+
+# Environment
+.env
+.env.local
+
+# Misc
+*.bak
+*.tmp

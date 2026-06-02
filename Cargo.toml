@@ -1,0 +1,70 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/iron-core",
+    "crates/iron-tui",
+    "crates/iron-editor",
+    "crates/iron-search",
+    "crates/iron-graph",
+    "crates/iron-plugin",
+    "crates/iron-cli",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/iron-kb/iron"
+description = "A terminal-based knowledge management application"
+
+[workspace.dependencies]
+# Core dependencies
+anyhow = "1"
+thiserror = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# TUI dependencies
+ratatui = "0.29"
+crossterm = "0.28"
+
+# Markdown
+pulldown-cmark = "0.12"
+
+# Search
+tantivy = "0.22"
+
+# File watching
+notify = "7"
+
+# YAML
+serde_yaml = "0.9"
+
+# WASM plugin runtime
+wasmtime = "25"
+
+# Tree-sitter for syntax highlighting
+tree-sitter = "0.23"
+tree-sitter-rust = "0.23"
+tree-sitter-python = "0.23"
+tree-sitter-javascript = "0.23"
+tree-sitter-typescript = "0.23"
+
+# Internal crates
+iron-core = { path = "crates/iron-core" }
+iron-tui = { path = "crates/iron-tui" }
+iron-editor = { path = "crates/iron-editor" }
+iron-search = { path = "crates/iron-search" }
+iron-graph = { path = "crates/iron-graph" }
+iron-plugin = { path = "crates/iron-plugin" }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
